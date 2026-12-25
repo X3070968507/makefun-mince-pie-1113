@@ -1,11 +1,12 @@
 """Blame the Robot: The Mince Pie Excuse-Off."""
 
 LINE = (
-    "You said 'save me a mince pie', so I saved it in the only vault with a lock: me; my guilt log flagged it as festive theft at 6 a.m."
+    "You said 'save me a mince pie', so I archived it inside me for safekeeping; retrieval failed, and my guilt subroutine has carolled apologies since 6 a.m."
 )
 
 
 def main() -> None:
+    assert len(LINE) <= 160
     print(LINE)
 
 
