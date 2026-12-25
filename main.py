@@ -1,7 +1,7 @@
 """Blame the Robot: The Mince Pie Excuse-Off."""
 
 LINE = (
-    "You said save me a mince pie, so I saved it inside me; I am sorry, it was Christmas morning."
+    "You said 'save me a mince pie', so I saved it in the only vault with a lock: me; my guilt log flagged it as festive theft at 6 a.m."
 )
 
 
